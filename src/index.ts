@@ -19,7 +19,7 @@ app.use(express.json());
 app.use(morgan('dev'));
 
 // Port provided by Render
-const PORT = Number(process.env.PORT) || 3000;
+const PORT = Number(process.env['PORT']) || 3000;
 
 // Swagger documentation
 app.use('/docs', swaggerUi.serve, swaggerUi.setup(swaggerSpec));
